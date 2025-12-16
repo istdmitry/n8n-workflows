@@ -1,0 +1,16 @@
+# System
+.DS_Store
+Thumbs.db
+
+# n8n Runtime (just in case of local accidents)
+.n8n/
+config/
+
+# Environment
+.env*
+!env/env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
